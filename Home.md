@@ -1,2 +1,33 @@
 ## 学習メモ
 このページに学んだことや調べたことを記載する
+
+## DataBinding
+`app/build.gradle` に以下の記述を追加する。
+```gradle
+android {
+
+    /// ...省略...
+
+    buildFeatures {
+        dataBinding true
+    }
+}
+```
+
+プログラムではなく、宣言形式でUIコンポーネントをアプリのデータソースにバインドできる。
+
+```xml
+<TextView
+        android:text="@{viewmodel.userName}" />
+```
+
+コードの場合は次の通り
+```kotlin
+    findViewById<TextView>(R.id.sample_text).apply {
+        text = viewModel.userName
+    }
+```
+
+- [Databinding: Android デベロッパー](https://developer.android.com/jetpack/androidx/releases/databinding?hl=ja)
+- [データバインディング ライブラリ: Android デベロッパー](https://developer.android.com/topic/libraries/data-binding?hl=ja)
+- [Data Binding in Android: コードラボ](https://codelabs.developers.google.com/codelabs/android-databinding/#0)
