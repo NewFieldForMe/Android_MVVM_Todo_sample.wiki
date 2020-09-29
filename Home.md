@@ -31,3 +31,7 @@ android {
 - [Databinding: Android デベロッパー](https://developer.android.com/jetpack/androidx/releases/databinding?hl=ja)
 - [データバインディング ライブラリ: Android デベロッパー](https://developer.android.com/topic/libraries/data-binding?hl=ja)
 - [Data Binding in Android: コードラボ](https://codelabs.developers.google.com/codelabs/android-databinding/#0)
+
+## package構成
+特に定まっていない。とりあえず、以下を参考にする。
+- [Androidアプリのパッケージ構成の個人的ベストプラクティス](http://kobakei.hatenadiary.jp/entry/2017/04/10/173226)
