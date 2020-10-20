@@ -35,3 +35,9 @@ android {
 ## package構成
 特に定まっていない。とりあえず、以下を参考にする。
 - [Androidアプリのパッケージ構成の個人的ベストプラクティス](http://kobakei.hatenadiary.jp/entry/2017/04/10/173226)
+
+# MVVMの構成について
+## Repository
+- [【Android】MVVMについて: Qiita](https://qiita.com/s_emoto/items/08e46b18f72c3b303b12)を参考にした。
+  - 必須ではないが、実際にデータが保存されている場所に直接アクセスするクラスを用意する。
+  - 必要に応じて、CRUDを行うメソッドを実装する
