@@ -1,6 +1,9 @@
 ## 学習メモ
 このページに学んだことや調べたことを記載する
 
+## 全体的な説明
+- [Androidのライフサイクルの基礎からViewModel, LiveData, Kotlin Coroutinesまでを流れるように説明したい: Qiita](https://qiita.com/takahirom/items/3f012d46e15a1666fa33)
+
 ## DataBinding
 `app/build.gradle` に以下の記述を追加する。
 ```gradle
